@@ -1,27 +1,13 @@
-## hello, i'm thomas (deglebe)
+## thomas bruce
 
-computer science student, hobby developer, runner
+compsci/math dual major
 
-i use sourcehut extensively as well...
+stepping back from publishing my personal projects on github, due to the
+overabundance of llm scraping, as well as microsoft's strong anti-human
+policies. you can find me on sourcehut, though i am not super-active.
 
 [sr.ht/~deglebe](https://sr.ht/~deglebe/)
 
-#### me:
-- intern on ibm's gpfs core development team. this has left me very busy
-- currently learning about compiler design
-- how to reach me: `git at tdbio dot me`
-- language proficiency: english (native), scots (native), shaetlan (conversant), german (working proficiency)
-
-#### featured projects:
-- [6502](https://github.com/deglebe/6502) - student project: 6502 emulator in c
-- [sudoku](https://github.com/deglebe/sudoku) - native sudoku with builtin puzzle generation and lua moddability
-- [got](https://github.com/deglebe/got) - tui git staging/commit manager
-- [vimwm](https://github.com/deglebe/vimwm) - use vimserver/perl as your x11 window manager
-
-<details>
-  <summary>stats</summary>
-  <p align="center">
-      <img src="profile-3d-contrib/profile-season.svg"/>
-  </p>
-</details>
+as such, most github activity is/will be for contributing to other projects, as
+well as school uses.
 
